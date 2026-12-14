@@ -1,0 +1,12 @@
+erDiagram
+    GROUPS ||--o{ STUDENTS : contains
+    GROUPS {
+        varchar code PK
+    }
+    STUDENTS {
+        integer id PK
+        varchar lastName
+        varchar firstName
+        varchar middleName
+        varchar group FK
+    }

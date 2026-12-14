@@ -1,0 +1,18 @@
+{
+  "name": "web-portal-lab-6",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/api.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "sequelize": "^6.37.7",
+    "pg": "^8.13.3",
+    "pg-hstore": "^2.3.4"
+  }
+}
